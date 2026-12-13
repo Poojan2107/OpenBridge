@@ -6,6 +6,8 @@
 
 **AI-powered open-source onboarding mentor that turns overwhelmed newcomers into confident contributors.**
 
+**Live:** [openbridgeproject.vercel.app](https://openbridgeproject.vercel.app)
+
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://typescriptlang.org)
 [![React 19](https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev)
 [![Gemini 2.5 Flash](https://img.shields.io/badge/Gemini_2.5_AI-886FBF?style=flat&logo=google&logoColor=white)](https://ai.google.dev)
